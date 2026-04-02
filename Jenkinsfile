@@ -15,7 +15,7 @@ pipeline {
             agent any
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/rhezatesar/bank-microservices-maven.git'
+                    url: 'https://github.com/ferilauw/bank-microservices-maven.git'
             }
         }
 
